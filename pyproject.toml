@@ -12,21 +12,22 @@ classifiers = [
 dependencies = [
   "flask>=3.1.3",
   "flask-limiter[redis]>=4.1.1",
-  "gunicorn>=26.2.0",
-  "psycopg[pool]>=3.3.8",
+  "gunicorn",
+  "psycopg[pool]",
 ]
 optional-dependencies.fast = [
-  "gunicorn[fast]>=26.2.0",
-  "psycopg[c]>=3.3.8",
+  "gunicorn[fast]",
+  "psycopg[c]",
 ]
 
 [dependency-groups]
 dev = [
-  "psycopg[binary]>=3.3.8",
+  "psycopg[binary]",
   "werkzeug>=3.1.9",
 ]
 
 [tool.uv]
+constraint-dependencies = [ "gunicorn>=27.0.1", "psycopg>=3.3.9" ]
 package = false
 
 [tool.djlint]
